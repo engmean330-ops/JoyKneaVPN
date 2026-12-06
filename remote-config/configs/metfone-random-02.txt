@@ -1,1 +1,1 @@
-vless://25a6868e-9455-4f49-a7fd-57bc13917650@172.64.151.167:443?path=%2Fvless&security=tls&encryption=none&host=mahboub.echotunnelscript.xyz&type=ws#echo
+vless://1ca36b11-b6c2-48e8-8603-a1a1090025a2@104.18.36.89:443?mode=auto&path=%2F&security=tls&encryption=none&insecure=0&host=indo.khmer.qzz.io&fp=chrome&type=xhttp&allowInsecure=0&sni=indo.khmer.qzz.io#hi
