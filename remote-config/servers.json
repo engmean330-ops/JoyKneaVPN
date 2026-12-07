@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updated_at": "2026-12-06T05:14:57.177Z",
+  "version": 17,
+  "updated_at": "2026-12-07T05:22:43.330355+00:00",
   "minimum_app_version": 17,
   "servers": [
     {
@@ -21,67 +21,67 @@
     },
     {
       "id": "metfone-random-03",
-      "name": "Metfone 3 Random IP",
+      "name": "Metfone 03",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-03.txt"
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"104.18.36.89\",\"port\":443,\"users\":[{\"id\":\"1ca36b11-b6c2-48e8-8603-a1a1090025a2\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/\",\"mode\":\"auto\",\"host\":\"indo.khmer.qzz.io\"},\"tlsSettings\":{\"serverName\":\"indo.khmer.qzz.io\",\"allowInsecure\":false,\"fingerprint\":\"chrome\"}}}]}"
     },
     {
       "id": "metfone-random-04",
-      "name": "Metfone 4 Random IP",
+      "name": "Metfone 04",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-04.txt"
+      "config": "vless://61e70ae2-ff22-454e-c83e-b4142d27b703@104.18.36.89:8080?path=%2F&security=none&encryption=none&host=free3june.sksvpn.shop&type=ws#Metfone%2004%20%7C"
     },
     {
       "id": "metfone-random-05",
-      "name": "Metfone 5 Random IP",
+      "name": "Metfone 05",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-05.txt"
+      "config": "vless://e82bc090-ccab-439a-f3f8-b29c60f9a0ea@104.18.36.89:8080?path=%2F&security=none&encryption=none&host=free17june.sksvpn.shop&type=ws#Metfone%2005%20%7C"
     },
     {
       "id": "metfone-random-06",
-      "name": "Metfone 6 Random IP",
+      "name": "Metfone 06",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-06.txt"
+      "config": "vless://fcd58b76-f333-4888-ba68-9d3c623ec7e0@104.18.36.89:8080?path=%2F&security=none&encryption=none&host=free6june.sksvpn.shop&type=ws#Metfone%2006%20%7C"
     },
     {
       "id": "metfone-random-07",
-      "name": "Metfone 7 Random IP",
+      "name": "Metfone 07",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-07.txt"
+      "config": "vless://eed9ce02-ae06-456a-fd6f-13a5cbd3008b@104.18.36.89:8080?path=%2F&security=none&encryption=none&host=free5june.sksvpn.shop&type=ws#Metfone%2007%20%7C"
     },
     {
       "id": "metfone-random-08",
-      "name": "Metfone 8 Random IP",
+      "name": "Metfone 08",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-08.txt"
+      "config": "vless://863cec3d-d634-4341-9cfb-d58b244879f7@104.18.36.89:8080?path=%2F&security=none&encryption=none&host=free7june.sksvpn.shop&type=ws#Metfone%2008%20%7C"
     },
     {
       "id": "metfone-random-09",
-      "name": "Metfone 9 Random IP",
+      "name": "Metfone 09",
       "country": "KH",
-      "enabled": false,
-      "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-09.txt"
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiIxMDQuMTguMzYuODkiLCJhaWQiOiIwIiwiYWxwbiI6ImgzLGgyLGh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0Ijoic3NoMi5hbGZhaXNhbHZwbi5jb20iLCJpZCI6IjhkY2QyMzgwLTUyZDItNDU2NC05NzAwLWE5MjgyMGNlMmExZSIsImluc2VjdXJlIjoiMSIsIm5ldCI6IndzIiwicGF0aCI6Ii84NDQzL3ZtZXNzIiwicGNzIjoiIiwicG9ydCI6Ijg0NDMiLCJwcyI6Ik1ldGZvbmUgMDkgfCIsInNjeSI6ImF1dG8iLCJzbmkiOiJzc2gyLmFsZmFpc2FsdnBuLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9"
     },
     {
       "id": "metfone-random-10",
-      "name": "Metfone 10 Random IP",
+      "name": "Metfone 10",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/metfone-random-10.txt"
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"104.18.36.89\",\"port\":443,\"users\":[{\"id\":\"dccc53ce-2d20-49f9-af36-94e6c5be21de\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/stc\",\"mode\":\"auto\",\"host\":\"mobilyv2.alfaisalvpn.com\"},\"tlsSettings\":{\"serverName\":\"mobilyv2.alfaisalvpn.com\",\"allowInsecure\":false}}}]}"
     },
     {
       "id": "smart-sp-random-01",
@@ -165,83 +165,83 @@
     },
     {
       "id": "cellcard-random-01",
-      "name": "Cellcard Free 1 Random IP",
+      "name": "Callcard 01",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-01.txt"
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"cdn.yellowmessenger.com\",\"port\":443,\"users\":[{\"id\":\"7919076a-0963-4673-83dd-1f335b44de8b\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/\",\"mode\":\"auto\",\"host\":\"kh.khmer.qzz.io\"},\"tlsSettings\":{\"serverName\":\"kh.khmer.qzz.io\",\"allowInsecure\":false,\"fingerprint\":\"chrome\"}}}]}"
     },
     {
       "id": "cellcard-random-02",
-      "name": "Cellcard Free 2 Random IP",
+      "name": "Callcard 02",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-02.txt"
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"cdn.yellowmessenger.com\",\"port\":443,\"users\":[{\"id\":\"1ca36b11-b6c2-48e8-8603-a1a1090025a2\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/\",\"mode\":\"auto\",\"host\":\"indo.khmer.qzz.io\"},\"tlsSettings\":{\"serverName\":\"indo.khmer.qzz.io\",\"allowInsecure\":false,\"fingerprint\":\"chrome\"}}}]}"
     },
     {
       "id": "cellcard-random-03",
-      "name": "Cellcard Free 3 Random IP",
+      "name": "Callcard 03",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-03.txt"
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"cdn.yellowmessenger.com\",\"port\":443,\"users\":[{\"id\":\"54559b72-bb08-4b76-a39d-b4f320fbec86\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/\",\"mode\":\"packet-up\"},\"tlsSettings\":{\"serverName\":\"sganajakvipxzxz20270630.anajakvpnvip.filegear-sg.me\",\"allowInsecure\":false,\"alpn\":[\"h2\"]}}}]}"
     },
     {
       "id": "cellcard-random-04",
-      "name": "Cellcard Free 4 Random IP",
+      "name": "Callcard 04",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-04.txt"
+      "config": "vless://863cec3d-d634-4341-9cfb-d58b244879f7@cdn.yellowmessenger.com:8080?path=%2F&security=none&encryption=none&host=free7june.sksvpn.shop&type=ws#Callcard%204"
     },
     {
       "id": "cellcard-random-05",
-      "name": "Cellcard Free 5 Random IP",
+      "name": "Callcard 05",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-05.txt"
+      "config": "vless://eed9ce02-ae06-456a-fd6f-13a5cbd3008b@cdn.yellowmessenger.com:8080?path=%2F&security=none&encryption=none&host=free5june.sksvpn.shop&type=ws#Callcard%205"
     },
     {
       "id": "cellcard-random-06",
-      "name": "Cellcard Free 6 Random IP",
+      "name": "Callcard 06",
       "country": "KH",
-      "enabled": false,
-      "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-06.txt"
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiJjZG4ueWVsbG93bWVzc2VuZ2VyLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiaXBhLmxpdHJvbngueHl6IiwiaWQiOiI1N2Q0Nzc1NC1lNjgzLTQ0ZmItOTFjZi0xOTg3YTI4YTUxNzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiODA4MCIsInBzIjoiQ2FsbGNhcmQgNiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
     },
     {
       "id": "cellcard-random-07",
-      "name": "Cellcard Free 7 Random IP",
+      "name": "Callcard 07",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-07.txt"
+      "config": "vless://e82bc090-ccab-439a-f3f8-b29c60f9a0ea@cdn.yellowmessenger.com:8080?path=%2F&security=none&encryption=none&host=free17june.sksvpn.shop&type=ws#Callcard%207"
     },
     {
       "id": "cellcard-random-08",
-      "name": "Cellcard Free 8 Random IP",
+      "name": "Callcard 08",
       "country": "KH",
-      "enabled": false,
-      "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-08.txt"
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiJjZG4ueWVsbG93bWVzc2VuZ2VyLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiaDMsaDIsaHR0cC8xLjEiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJzc2gyLmFsZmFpc2FsdnBuLmNvbSIsImlkIjoiYTljZDM4OGItY2NjYS00NDg4LTk2ZjctNDZjOTNmNWJmNzU3IiwiaW5zZWN1cmUiOiIxIiwibmV0Ijoid3MiLCJwYXRoIjoiLzEwMDAwL3ZtZXNzIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiQ2FsbGNhcmQgOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJzc2gyLmFsZmFpc2FsdnBuLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9"
     },
     {
       "id": "cellcard-random-09",
-      "name": "Cellcard Free 9 Random IP",
+      "name": "Callcard 09",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-09.txt"
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"cdn.yellowmessenger.com\",\"port\":443,\"users\":[{\"id\":\"dccc53ce-2d20-49f9-af36-94e6c5be21de\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/stc\",\"mode\":\"auto\",\"host\":\"mobilyv2.alfaisalvpn.com\"},\"tlsSettings\":{\"serverName\":\"mobilyv2.alfaisalvpn.com\",\"allowInsecure\":false}}}]}"
     },
     {
       "id": "cellcard-random-10",
-      "name": "Cellcard Free 10 Random IP",
+      "name": "Callcard 10",
       "country": "KH",
-      "enabled": false,
+      "enabled": true,
       "protocol": "vless",
-      "config_url": "https://raw.githubusercontent.com/engmean330-ops/JoyKneaVPN/main/remote-config/configs/cellcard-random-10.txt"
+      "config": "vless://34f6aab1-2ae9-4957-9066-dd71b2eadc73@cdn.yellowmessenger.com:8080?path=%2F&security=none&encryption=none&host=free16june.sksvpn.shop&type=ws#Callcard%2010"
     },
     {
       "id": "metfone-redeem",
@@ -298,6 +298,150 @@
       "enabled": true,
       "protocol": "vless",
       "config": "vless://34f32ec2-1d79-47dd-8e01-82d6db2dd414@104.18.36.89:80?path=%2F&security=none&encryption=none&host=v2ray-sg.engmean330.workers.dev&type=ws#Metfone%20USA"
+    },
+    {
+      "id": "metfone-profile-01",
+      "name": "Metfone 01",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"104.18.36.89\",\"port\":443,\"users\":[{\"id\":\"7919076a-0963-4673-83dd-1f335b44de8b\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/\",\"mode\":\"auto\",\"host\":\"kh.khmer.qzz.io\"},\"tlsSettings\":{\"serverName\":\"kh.khmer.qzz.io\",\"allowInsecure\":false,\"fingerprint\":\"chrome\"}}}]}"
+    },
+    {
+      "id": "metfone-profile-02",
+      "name": "Metfone 02",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"104.18.36.89\",\"port\":443,\"users\":[{\"id\":\"54559b72-bb08-4b76-a39d-b4f320fbec86\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"tls\",\"xhttpSettings\":{\"path\":\"/\",\"mode\":\"packet-up\"},\"tlsSettings\":{\"serverName\":\"sganajakvipxzxz20270630.anajakvpnvip.filegear-sg.me\",\"allowInsecure\":false,\"alpn\":[\"h2\"]}}}]}"
+    },
+    {
+      "id": "metfone-random-11",
+      "name": "Metfone 11",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://34f6aab1-2ae9-4957-9066-dd71b2eadc73@104.18.36.89:8080?path=%2F&security=none&encryption=none&host=free16june.sksvpn.shop&type=ws#Metfone%2011%20%7C"
+    },
+    {
+      "id": "metfone-random-12",
+      "name": "Metfone 12",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiIxMDQuMTguMzYuODkiLCJhaWQiOiIwIiwiYWxwbiI6ImgzLGgyLGh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0Ijoic3NoMi5hbGZhaXNhbHZwbi5jb20iLCJpZCI6ImE5Y2QzODhiLWNjY2EtNDQ4OC05NmY3LTQ2YzkzZjViZjc1NyIsImluc2VjdXJlIjoiMSIsIm5ldCI6IndzIiwicGF0aCI6Ii8xMDAwMC92bWVzcyIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6Ik1ldGZvbmUgMTIgfCIsInNjeSI6ImF1dG8iLCJzbmkiOiJzc2gyLmFsZmFpc2FsdnBuLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9"
+    },
+    {
+      "id": "metfone-random-13",
+      "name": "Metfone 13",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://34f32ec2-1d79-47dd-8e01-82d6db2dd414@104.18.36.89:80?path=%2F&security=none&encryption=none&host=v2ray-sg.engmean330.workers.dev&type=ws#Metfone%2013%20%7C"
+    },
+    {
+      "id": "metfone-random-14",
+      "name": "Metfone 14",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiIxMDQuMTguMzYuODkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImlwZS5saXRyb254Lnh5eiIsImlkIjoiYWU1MThiY2MtMWQ1YS00ZGNlLWJmN2YtN2RmYjQzOThlYzViIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiTWV0Zm9uZSAxNCB8Iiwic2N5IjoiYXV0byIsInNuaSI6ImlwZS5saXRyb254Lnh5eiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9"
+    },
+    {
+      "id": "metfone-random-15",
+      "name": "Metfone 15",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://eed9ce02-ae06-456a-fd6f-13a5cbd3008b@104.18.36.89:8080?path=%2F&security=none&encryption=none&host=free5june.sksvpn.shop&type=ws#Metfone%2015%20%7C"
+    },
+    {
+      "id": "metfone-random-16",
+      "name": "Metfone 16",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiIxMDQuMTguMzYuODkiLCJhaWQiOiIwIiwiYWxwbiI6Imh0dHAvMS4xIiwiZnAiOiIiLCJob3N0IjoiaXBlLmxpdHJvbngueHl6IiwiaWQiOiJhZTUxOGJjYy0xZDVhLTRkY2UtYmY3Zi03ZGZiNDM5OGVjNWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJNZXRmb25lIDE2IHwiLCJzY3kiOiJhdXRvIiwic25pIjoiaXBlLmxpdHJvbngueHl6IiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0="
+    },
+    {
+      "id": "metfone-random-17",
+      "name": "Metfone 17",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiIxMDQuMTguMzYuODkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImlwYS5saXRyb254Lnh5eiIsImlkIjoiNTdkNDc3NTQtZTY4My00NGZiLTkxY2YtMTk4N2EyOGE1MTc1IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzIiwicGNzIjoiIiwicG9ydCI6IjgwODAiLCJwcyI6Ik1ldGZvbmUgMTcgfCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+    },
+    {
+      "id": "metfone-random-18",
+      "name": "Metfone 18",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"104.18.36.89\",\"port\":80,\"users\":[{\"id\":\"dccc53ce-2d20-49f9-af36-94e6c5be21de\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"none\",\"xhttpSettings\":{\"path\":\"/stc\",\"mode\":\"auto\",\"host\":\"mobilyv2.alfaisalvpn.com\"}}}]}"
+    },
+    {
+      "id": "cellcard-random-11",
+      "name": "Callcard 11",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiJjZG4ueWVsbG93bWVzc2VuZ2VyLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiaHR0cC8xLjEiLCJmcCI6IiIsImhvc3QiOiJpcGUubGl0cm9ueC54eXoiLCJpZCI6ImFlNTE4YmNjLTFkNWEtNGRjZS1iZjdmLTdkZmI0Mzk4ZWM1YiIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii92bWVzcyIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkNhbGxjYXJkIDExIiwic2N5IjoiYXV0byIsInNuaSI6ImlwZS5saXRyb254Lnh5eiIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9"
+    },
+    {
+      "id": "cellcard-random-12",
+      "name": "Callcard 12",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiJjZG4ueWVsbG93bWVzc2VuZ2VyLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiaXBlLmxpdHJvbngueHl6IiwiaWQiOiJhZTUxOGJjYy0xZDVhLTRkY2UtYmY3Zi03ZGZiNDM5OGVjNWIiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDYWxsY2FyZCAxMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJpcGUubGl0cm9ueC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+    },
+    {
+      "id": "cellcard-random-13",
+      "name": "Callcard 13",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://eed9ce02-ae06-456a-fd6f-13a5cbd3008b@cdn.yellowmessenger.com:8080?path=%2F&security=none&encryption=none&host=free5june.sksvpn.shop&type=ws#Callcard%2013"
+    },
+    {
+      "id": "cellcard-random-14",
+      "name": "Callcard 14",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://61e70ae2-ff22-454e-c83e-b4142d27b703@cdn.yellowmessenger.com:8080?path=%2F&security=none&encryption=none&host=free3june.sksvpn.shop&type=ws#Callcard%2014"
+    },
+    {
+      "id": "cellcard-random-15",
+      "name": "Callcard 15",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://34f32ec2-1d79-47dd-8e01-82d6db2dd414@cdn.yellowmessenger.com:80?path=%2F&security=none&encryption=none&host=v2ray-sg.engmean330.workers.dev&type=ws#Callcard%2015"
+    },
+    {
+      "id": "cellcard-random-16",
+      "name": "Callcard 16",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "{\"outbounds\":[{\"tag\":\"proxy\",\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"cdn.yellowmessenger.com\",\"port\":80,\"users\":[{\"id\":\"dccc53ce-2d20-49f9-af36-94e6c5be21de\",\"encryption\":\"none\",\"level\":8}]}]},\"streamSettings\":{\"network\":\"xhttp\",\"security\":\"none\",\"xhttpSettings\":{\"path\":\"/stc\",\"mode\":\"auto\",\"host\":\"mobilyv2.alfaisalvpn.com\"}}}]}"
+    },
+    {
+      "id": "cellcard-random-17",
+      "name": "Callcard 17",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vmess",
+      "config": "vmess://eyJhZGQiOiJjZG4ueWVsbG93bWVzc2VuZ2VyLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiaDMsaDIsaHR0cC8xLjEiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJzc2gyLmFsZmFpc2FsdnBuLmNvbSIsImlkIjoiOGRjZDIzODAtNTJkMi00NTY0LTk3MDAtYTkyODIwY2UyYTFlIiwiaW5zZWN1cmUiOiIxIiwibmV0Ijoid3MiLCJwYXRoIjoiLzg0NDMvdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiQ2FsbGNhcmQgMTciLCJzY3kiOiJhdXRvIiwic25pIjoic3NoMi5hbGZhaXNhbHZwbi5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+    },
+    {
+      "id": "cellcard-random-18",
+      "name": "Callcard 18",
+      "country": "KH",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://fcd58b76-f333-4888-ba68-9d3c623ec7e0@cdn.yellowmessenger.com:8080?path=%2F&security=none&encryption=none&host=free6june.sksvpn.shop&type=ws#Callcard%2018"
     }
   ]
 }
