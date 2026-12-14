@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updated_at": "2026-12-07T05:22:43.330355+00:00",
+  "version": 19,
+  "updated_at": "2026-12-14T07:35:07+07:00",
   "minimum_app_version": 17,
   "servers": [
     {
@@ -186,6 +186,150 @@
       "enabled": true,
       "protocol": "vmess",
       "config": "vmess://eyJhZGQiOiJjZG4ueWVsbG93bWVzc2VuZ2VyLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiaDMsaDIsaHR0cC8xLjEiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJzc2gyLmFsZmFpc2FsdnBuLmNvbSIsImlkIjoiOGRjZDIzODAtNTJkMi00NTY0LTk3MDAtYTkyODIwY2UyYTFlIiwiaW5zZWN1cmUiOiIxIiwibmV0Ijoid3MiLCJwYXRoIjoiLzg0NDMvdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiQ2FsbGNhcmQgMTciLCJzY3kiOiJhdXRvIiwic25pIjoic3NoMi5hbGZhaXNhbHZwbi5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ=="
+    },
+    {
+      "id": "metfone-v19-01",
+      "name": "Metfone SG New 01",
+      "country": "SG",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://f906a918-ce6e-4593-a9be-1d4e39ded7a6@172.64.151.167:443?path=%2FMKK%2Fv1&security=tls&encryption=none&insecure=0&host=mkkhyper2026.citymart-myanmar.asia&fp=chrome&type=ws&allowInsecure=0&sni=mkkhyper2026.citymart-myanmar.asia#SG_Metfone%20FREE"
+    },
+    {
+      "id": "metfone-v19-02",
+      "name": "Metfone JP New 02",
+      "country": "JP",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://242cc1b1-55dc-46b0-967f-7c9afc1b5ace@170.114.45.51:443?path=%2Ftower2%2Fv1&security=tls&encryption=none&insecure=0&host=tower2.hyper-node.site&fp=chrome&type=ws&allowInsecure=0&sni=tower2.hyper-node.site#JP_Metfone%20Japan%20Free"
+    },
+    {
+      "id": "metfone-v19-03",
+      "name": "Metfone SG New 03",
+      "country": "SG",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://30831511-cb17-45a8-8e26-26e00deb12e8@172.64.151.167:443?path=%2FMkk%2Fv1&security=tls&encryption=none&insecure=0&host=app.mkk-timecity.site&fp=chrome&type=ws&allowInsecure=0&sni=app.mkk-timecity.site#SG_Metfone%20Free"
+    },
+    {
+      "id": "metfone-v19-04",
+      "name": "Metfone SG New 04",
+      "country": "SG",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://3a4d9e9b-f10a-4ecd-9e1d-15b267187192@172.64.151.167:443?path=%2Fwater%2Fv1&security=tls&encryption=none&insecure=0&host=watermelon.mytel.click&fp=chrome&type=ws&allowInsecure=0&sni=watermelon.mytel.click#SG_Metfone%20Free_%E2%88%9A"
+    },
+    {
+      "id": "metfone-v19-05",
+      "name": "Metfone JP New 05",
+      "country": "JP",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://049dcfda-4590-433d-ad32-0b1639d17827@172.64.151.167:443?path=%2Fbest%2Fv1&security=tls&encryption=none&insecure=0&host=best.mytel.click&fp=chrome&type=ws&allowInsecure=0&sni=best.mytel.click#JP_Metfone-%20Japan%20Free"
+    },
+    {
+      "id": "metfone-v19-06",
+      "name": "Metfone SG New 06",
+      "country": "SG",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://51979aa3-8634-4f94-b042-5d0e8a1d8455@172.64.151.167:443?path=%2Fluck%2Fv1&security=tls&encryption=none&insecure=0&host=lucky.mytel.click&fp=chrome&type=ws&allowInsecure=0&sni=lucky.mytel.click#SG_CA%20Metfone%20Free"
+    },
+    {
+      "id": "metfone-v19-07",
+      "name": "Metfone US New 07",
+      "country": "US",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://bf3aaa1d-bddc-4442-81d8-0f533dba59c1@172.64.151.167:443?path=%2Fmkk%2Fv1&security=tls&encryption=none&insecure=0&host=us-route.mkkbypass.bond&fp=chrome&type=ws&allowInsecure=0&sni=us-route.mkkbypass.bond#US_Metfone%20Free%20United_States"
+    },
+    {
+      "id": "metfone-v19-08",
+      "name": "Metfone JP New 08",
+      "country": "JP",
+      "carrier": "Metfone",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://4a915edd-882d-47c2-9e9b-e171e3f6c73d@172.64.151.167:443?path=%2Fbypass%2Fv1&security=tls&encryption=none&insecure=0&host=bypass.mkk-timecity.site&fp=chrome&type=ws&allowInsecure=0&sni=bypass.mkk-timecity.site#JP_Metfone%20Free-Japan_1"
+    },
+    {
+      "id": "cellcard-v19-01",
+      "name": "Cellcard SG New 01",
+      "country": "SG",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://f906a918-ce6e-4593-a9be-1d4e39ded7a6@172.64.151.167:443?path=%2FMKK%2Fv1&security=tls&encryption=none&insecure=0&host=mkkhyper2026.citymart-myanmar.asia&fp=chrome&type=ws&allowInsecure=0&sni=mkkhyper2026.citymart-myanmar.asia#SG_Cellcard%20FREE"
+    },
+    {
+      "id": "cellcard-v19-02",
+      "name": "Cellcard JP New 02",
+      "country": "JP",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://242cc1b1-55dc-46b0-967f-7c9afc1b5ace@170.114.45.51:443?path=%2Ftower2%2Fv1&security=tls&encryption=none&insecure=0&host=tower2.hyper-node.site&fp=chrome&type=ws&allowInsecure=0&sni=tower2.hyper-node.site#JP_Callcard%20Japan%20Free"
+    },
+    {
+      "id": "cellcard-v19-03",
+      "name": "Cellcard SG New 03",
+      "country": "SG",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://30831511-cb17-45a8-8e26-26e00deb12e8@cdn.yellowmessenger.com:443?path=%2FMkk%2Fv1&security=tls&encryption=none&insecure=0&host=app.mkk-timecity.site&fp=chrome&type=ws&allowInsecure=0&sni=app.mkk-timecity.site#SG_Cellcard%20Free"
+    },
+    {
+      "id": "cellcard-v19-04",
+      "name": "Cellcard SG New 04",
+      "country": "SG",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://3a4d9e9b-f10a-4ecd-9e1d-15b267187192@cdn.yellowmessenger.com:443?path=%2Fwater%2Fv1&security=tls&encryption=none&insecure=0&host=watermelon.mytel.click&fp=chrome&type=ws&allowInsecure=0&sni=watermelon.mytel.click#SG_Cellcard%20Free_%E2%88%9A"
+    },
+    {
+      "id": "cellcard-v19-05",
+      "name": "Cellcard JP New 05",
+      "country": "JP",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://049dcfda-4590-433d-ad32-0b1639d17827@cdn.yellowmessenger.com:443?path=%2Fbest%2Fv1&security=tls&encryption=none&insecure=0&host=best.mytel.click&fp=chrome&type=ws&allowInsecure=0&sni=best.mytel.click#JP_Cellcard-%20Japan%20Free"
+    },
+    {
+      "id": "cellcard-v19-06",
+      "name": "Cellcard SG New 06",
+      "country": "SG",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://51979aa3-8634-4f94-b042-5d0e8a1d8455@cdn.yellowmessenger.com:443?path=%2Fluck%2Fv1&security=tls&encryption=none&insecure=0&host=lucky.mytel.click&fp=chrome&type=ws&allowInsecure=0&sni=lucky.mytel.click#SG_CA%20Cellcard%20Free"
+    },
+    {
+      "id": "cellcard-v19-07",
+      "name": "Cellcard US New 07",
+      "country": "US",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://bf3aaa1d-bddc-4442-81d8-0f533dba59c1@cdn.yellowmessenger.com:443?path=%2Fmkk%2Fv1&security=tls&encryption=none&insecure=0&host=us-route.mkkbypass.bond&fp=chrome&type=ws&allowInsecure=0&sni=us-route.mkkbypass.bond#US_Callcard%20Free%20United_States"
+    },
+    {
+      "id": "cellcard-v19-08",
+      "name": "Cellcard JP New 08",
+      "country": "JP",
+      "carrier": "Cellcard",
+      "enabled": true,
+      "protocol": "vless",
+      "config": "vless://4a915edd-882d-47c2-9e9b-e171e3f6c73d@cdn.yellowmessenger.com:443?path=%2Fbypass%2Fv1&security=tls&encryption=none&insecure=0&host=bypass.mkk-timecity.site&fp=chrome&type=ws&allowInsecure=0&sni=bypass.mkk-timecity.site#JP_Cellcard%20Free-Japan_1"
     }
   ]
 }
